@@ -3,9 +3,9 @@
 ## Isolated model-compat build
 
 This worktree is `fix/model-compat`, based on `0520f4f`. At the user's
-explicit request, this build targets the existing `azmoe/1404hen-fix` main
-branch and Pages URL: https://techland010.github.io/1404/ . The original
-`azmoe/1404hen` source worktree is unchanged. This is a model compatibility
+explicit request, this build targets the existing main
+branch and Pages URL: https://techland010.github.io/1404/
+source worktree is unchanged. This is a model compatibility
 test build, not a hardware-verified PS4 Pro kernel fix.
 
 1. On a PS4 with firmware 14.04, choose **PS4 Pro**, **PS4 Slim**, or
